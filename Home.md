@@ -1,1 +1,19 @@
 Welcome to the SEC-480 wiki!
+
+# Directory
+| Date | Assignment | Submission Doc | Tech Journal
+| ------------- | ------------- | ------------- | ------------- |
+| 9/8 | Lab 1.1 Warmup | [Thomsen_Warmup](https://github.com/dthomsen116/SEC-480/blob/main/Sub%20Docs/Thomsen_1.1-Warmup.pdf) | N/A |
+| 9/8 | Lab 1.1 Report | [Gloin Report](https://github.com/dthomsen116/SEC-480/blob/main/Sub%20Docs/Gloin%20report.pdf) | N/A |
+| 9/8 | Lab 2.2 | [LFI and RFI](https://github.com/dthomsen116/SEC-480/blob/main/Sub%20Docs/Thomsen_2.2.pdf) | [LFI/RFI TJ](https://github.com/dthomsen116/SEC-480/wiki/Lab-2.2-%E2%80%90-File-Inclusion-Vulnerabilities) |
+|  |  | []() | []() |
+|  |  | []() | []() |
+|  |  | []() | []() |
+|  |  | []() | []() |
+|  |  | []() | []() |
+
+
+
+
+
+
