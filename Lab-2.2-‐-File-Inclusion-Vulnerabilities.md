@@ -1,6 +1,6 @@
 # Local File Inclusion
 
-# [Lab Doc]() and [Sub Doc]()
+# [Lab Doc](https://github.com/dthomsen116/SEC-480/blob/main/Lab%20Docs/Lab%202.2%20-%20File%20Inclusion%20Vulnerabilities.pdf) and [Sub Doc](https://github.com/dthomsen116/SEC-480/blob/main/Sub%20Docs/Thomsen_2.2.pdf)
 
 ## Steps
 
