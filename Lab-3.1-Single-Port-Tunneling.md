@@ -14,6 +14,8 @@ This is very similar to the forward tunnel however, rather than using the SSH fl
 
 ![image](https://github.com/dthomsen116/SEC-480/assets/71229951/e5b825e1-ef3a-4da1-9d5b-4de05e4c5a94)
 
+### SSH tunnel utilizing a passwordless user
+
 The next part is where it begins to get a bit confusing but I will try to keep it simple. We have to make a passwordless temp SSH user, that SSH's using its public key from B2. After this, we can SSH from B1 to B2 using an even longer SSH command ( `ssh -o StrictHostKeyChecking=no -T -R 7000:localhost:6789 temp@10.0.17.74 -i temp` ) that creates a tunnel using the passwordless user's account. 
 
 ![image](https://github.com/dthomsen116/SEC-480/assets/71229951/bc705cce-e674-4c73-ab53-51ece9a02463)
