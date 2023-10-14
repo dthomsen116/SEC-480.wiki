@@ -1,5 +1,3 @@
-# Lab 3.1 Single Port Tunneling
-
 # [Lab Documentation](https://github.com/dthomsen116/SEC-480/blob/main/Lab%20Docs/Lab%203.1%20Single%20Port%20Tunneling.pdf)
 
 ## Steps
