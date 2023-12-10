@@ -10,7 +10,7 @@ Welcome to the SEC-480 wiki!
 | 9/16 | Target 2  - Exploiting Bifur | [Bifur Report](https://github.com/dthomsen116/SEC-480/blob/main/Sub%20Docs/Bifur%20report.pdf) |  |
 | 10/12 | Target 3 - Exploiting Boromir | [Boromir Report](https://github.com/dthomsen116/SEC-480/blob/main/Sub%20Docs/Boromir%20Report.pdf) |  |
 | 10/29 | Target 4 - Exploiting Shadowfax| [Shadowfax Report](https://github.com/dthomsen116/SEC-480/blob/main/Sub%20Docs/Shadowfax%20Report.pdf) | []() |
-| 10/31 | Target 5 - Exploiting Rohan| []() | []() |
+| 10/31 | Target 5 - Exploiting Rohan| [Rohan Report](https://github.com/dthomsen116/SEC-480/blob/main/Sub%20Docs/Rohan%20Report.pdf) | []() |
 
 
 
