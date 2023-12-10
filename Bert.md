@@ -66,7 +66,16 @@ Develop a Bert Remote Buffer Overflow Exploit
 
 ![image](https://github.com/dthomsen116/SEC-480/assets/71229951/d4565817-2b33-4f37-bd6e-2cf69bfe8203)
 
-13) 
+13) Run the fuzzer against bert and utilize the reverse shell into the system (Had to have [Micah K.](https://github.com/MicahKezar) run the code as my environment was borked. 
+
+![image](https://github.com/dthomsen116/SEC-480/assets/71229951/f245bd32-04b5-497b-9b70-223ff2c4ff04)
+
+![image](https://github.com/dthomsen116/SEC-480/assets/71229951/7e46c2a4-b523-408d-be27-831eb84ab685)
+
+![image](https://github.com/dthomsen116/SEC-480/assets/71229951/63b1a83a-0f8e-42e9-95a5-1dce7aa7ef16)
+
+![image](https://github.com/dthomsen116/SEC-480/assets/71229951/89aca6c2-8808-41c8-bd57-3b0f4dcbdc4b)
+
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
